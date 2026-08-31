@@ -1,0 +1,101 @@
+inspection_id,inspection_date,zone,site_name,inspection_type,rodent_sign_level,entry_point_pressure_index,harborage_sign_index,site_cleanliness_gap_index,days_since_last_inspection
+INSP-00001,2026-07-04,Central,Site 001,Drainage,Moderate Signs,0.895,0.684,0.596,1
+INSP-00002,2026-07-07,North-East,Site 002,Rodent Signs,No Signs,0.281,0.737,0.855,3
+INSP-00003,2026-07-10,North,Site 003,Drainage,Minor Signs,0.534,0.175,0.317,8
+INSP-00004,2026-07-13,East,Site 004,Rodent Signs,No Signs,0.219,0.748,0.675,7
+INSP-00005,2026-07-16,South,Site 005,Waste Storage,No Signs,0.589,0.279,0.598,7
+INSP-00006,2026-07-19,West,Site 006,Building Perimeter,Minor Signs,0.814,0.576,0.111,2
+INSP-00007,2026-07-22,Central,Site 007,Rodent Signs,No Signs,0.316,0.285,0.441,8
+INSP-00008,2026-07-25,North-East,Site 008,Building Perimeter,No Signs,0.893,0.891,0.937,3
+INSP-00009,2026-07-28,North,Site 009,Waste Storage,Moderate Signs,0.238,0.949,0.592,0
+INSP-00010,2026-07-31,East,Site 010,Sanitation,Minor Signs,0.293,0.64,0.604,0
+INSP-00011,2026-08-03,South,Site 011,Drainage,Moderate Signs,0.431,0.144,0.623,3
+INSP-00012,2026-08-06,West,Site 012,Building Perimeter,No Signs,0.631,0.264,0.579,2
+INSP-00013,2026-08-09,Central,Site 013,Building Perimeter,Minor Signs,0.537,0.493,0.22,7
+INSP-00014,2026-08-12,North-East,Site 014,Drainage,Minor Signs,0.805,0.1,0.845,6
+INSP-00015,2026-08-15,North,Site 015,Drainage,Minor Signs,0.814,0.304,0.395,6
+INSP-00016,2026-08-18,East,Site 016,Drainage,Moderate Signs,0.339,0.49,0.535,7
+INSP-00017,2026-08-21,South,Site 017,Building Perimeter,Minor Signs,0.258,0.495,0.662,6
+INSP-00018,2026-08-24,West,Site 018,Building Perimeter,Moderate Signs,0.511,0.329,0.2,8
+INSP-00019,2026-08-27,Central,Site 019,Building Perimeter,Minor Signs,0.338,0.908,0.392,9
+INSP-00020,2026-08-30,North-East,Site 020,Drainage,No Signs,0.576,0.548,0.364,7
+INSP-00021,2026-07-02,North,Site 021,Waste Storage,No Signs,0.129,0.34,0.827,11
+INSP-00022,2026-07-05,East,Site 022,Building Perimeter,No Signs,0.735,0.358,0.373,0
+INSP-00023,2026-07-08,South,Site 023,Waste Storage,Moderate Signs,0.104,0.577,0.734,8
+INSP-00024,2026-07-11,West,Site 024,Sanitation,Minor Signs,0.687,0.584,0.689,4
+INSP-00025,2026-07-14,Central,Site 025,Building Perimeter,Moderate Signs,0.248,0.143,0.257,6
+INSP-00026,2026-07-17,North-East,Site 026,Building Perimeter,Minor Signs,0.87,0.818,0.221,1
+INSP-00027,2026-07-20,North,Site 027,Building Perimeter,Minor Signs,0.285,0.091,0.574,8
+INSP-00028,2026-07-23,East,Site 028,Rodent Signs,Moderate Signs,0.081,0.599,0.645,4
+INSP-00029,2026-07-26,South,Site 029,Building Perimeter,Minor Signs,0.659,0.059,0.872,4
+INSP-00030,2026-07-29,West,Site 030,Waste Storage,Minor Signs,0.815,0.519,0.804,2
+INSP-00031,2026-08-01,Central,Site 031,Sanitation,No Signs,0.182,0.549,0.675,10
+INSP-00032,2026-08-04,North-East,Site 032,Sanitation,No Signs,0.509,0.519,0.533,3
+INSP-00033,2026-08-07,North,Site 033,Rodent Signs,Moderate Signs,0.522,0.791,0.876,9
+INSP-00034,2026-08-10,East,Site 034,Drainage,No Signs,0.281,0.762,0.209,9
+INSP-00035,2026-08-13,South,Site 035,Waste Storage,Major Signs,0.872,0.439,0.213,1
+INSP-00036,2026-08-16,West,Site 036,Rodent Signs,No Signs,0.899,0.664,0.348,8
+INSP-00037,2026-08-19,Central,Site 037,Rodent Signs,No Signs,0.737,0.358,0.406,0
+INSP-00038,2026-08-22,North-East,Site 038,Building Perimeter,Minor Signs,0.582,0.323,0.141,8
+INSP-00039,2026-08-25,North,Site 039,Drainage,No Signs,0.392,0.138,0.264,8
+INSP-00040,2026-08-28,East,Site 040,Sanitation,Minor Signs,0.648,0.096,0.145,3
+INSP-00041,2026-08-31,South,Site 041,Sanitation,Moderate Signs,0.216,0.576,0.307,1
+INSP-00042,2026-07-03,West,Site 042,Building Perimeter,No Signs,0.5,0.294,0.653,3
+INSP-00043,2026-07-06,Central,Site 043,Rodent Signs,Minor Signs,0.911,0.303,0.855,7
+INSP-00044,2026-07-09,North-East,Site 044,Rodent Signs,Moderate Signs,0.663,0.231,0.463,11
+INSP-00045,2026-07-12,North,Site 045,Sanitation,No Signs,0.08,0.385,0.479,0
+INSP-00046,2026-07-15,East,Site 046,Waste Storage,No Signs,0.488,0.643,0.77,8
+INSP-00047,2026-07-18,South,Site 047,Waste Storage,Minor Signs,0.525,0.483,0.114,8
+INSP-00048,2026-07-21,West,Site 048,Building Perimeter,No Signs,0.316,0.234,0.444,7
+INSP-00049,2026-07-24,Central,Site 049,Drainage,No Signs,0.195,0.671,0.565,3
+INSP-00050,2026-07-27,North-East,Site 050,Sanitation,Minor Signs,0.17,0.145,0.255,0
+INSP-00051,2026-07-30,North,Site 051,Drainage,No Signs,0.224,0.366,0.561,9
+INSP-00052,2026-08-02,East,Site 052,Rodent Signs,Moderate Signs,0.362,0.087,0.616,9
+INSP-00053,2026-08-05,South,Site 053,Waste Storage,Major Signs,0.323,0.401,0.298,11
+INSP-00054,2026-08-08,West,Site 054,Sanitation,Minor Signs,0.543,0.333,0.87,5
+INSP-00055,2026-08-11,Central,Site 055,Building Perimeter,Minor Signs,0.4,0.284,0.627,8
+INSP-00056,2026-08-14,North-East,Site 056,Drainage,No Signs,0.979,0.225,0.933,5
+INSP-00057,2026-08-17,North,Site 057,Drainage,Minor Signs,0.188,0.425,0.407,5
+INSP-00058,2026-08-20,East,Site 058,Building Perimeter,Minor Signs,0.921,0.834,0.304,10
+INSP-00059,2026-08-23,South,Site 059,Rodent Signs,Moderate Signs,0.704,0.211,0.628,9
+INSP-00060,2026-08-26,West,Site 060,Building Perimeter,Minor Signs,0.74,0.059,0.935,7
+INSP-00061,2026-08-29,Central,Site 061,Sanitation,No Signs,0.302,0.47,0.497,0
+INSP-00062,2026-07-01,North-East,Site 062,Waste Storage,Minor Signs,0.261,0.576,0.865,0
+INSP-00063,2026-07-04,North,Site 063,Sanitation,Moderate Signs,0.085,0.414,0.797,9
+INSP-00064,2026-07-07,East,Site 064,Sanitation,Moderate Signs,0.229,0.272,0.689,9
+INSP-00065,2026-07-10,South,Site 065,Waste Storage,Minor Signs,0.164,0.66,0.734,7
+INSP-00066,2026-07-13,West,Site 066,Rodent Signs,No Signs,0.591,0.668,0.72,1
+INSP-00067,2026-07-16,Central,Site 067,Building Perimeter,Moderate Signs,0.682,0.765,0.764,7
+INSP-00068,2026-07-19,North-East,Site 068,Drainage,No Signs,0.19,0.499,0.156,10
+INSP-00069,2026-07-22,North,Site 069,Waste Storage,Minor Signs,0.461,0.912,0.844,2
+INSP-00070,2026-07-25,East,Site 070,Rodent Signs,Moderate Signs,0.157,0.78,0.728,7
+INSP-00071,2026-07-28,South,Site 071,Drainage,No Signs,0.328,0.473,0.582,11
+INSP-00072,2026-07-31,West,Site 072,Waste Storage,Moderate Signs,0.362,0.769,0.881,11
+INSP-00073,2026-08-03,Central,Site 073,Waste Storage,Minor Signs,0.949,0.936,0.498,11
+INSP-00074,2026-08-06,North-East,Site 074,Building Perimeter,No Signs,0.472,0.328,0.753,5
+INSP-00075,2026-08-09,North,Site 075,Sanitation,Moderate Signs,0.39,0.815,0.524,1
+INSP-00076,2026-08-12,East,Site 076,Rodent Signs,Minor Signs,0.191,0.808,0.59,3
+INSP-00077,2026-08-15,South,Site 077,Sanitation,Minor Signs,0.766,0.61,0.832,0
+INSP-00078,2026-08-18,West,Site 078,Drainage,No Signs,0.874,0.59,0.748,4
+INSP-00079,2026-08-21,Central,Site 079,Rodent Signs,Minor Signs,0.362,0.227,0.225,6
+INSP-00080,2026-08-24,North-East,Site 080,Rodent Signs,Minor Signs,0.844,0.699,0.17,0
+INSP-00081,2026-08-27,North,Site 081,Sanitation,No Signs,0.127,0.908,0.777,1
+INSP-00082,2026-08-30,East,Site 082,Waste Storage,Minor Signs,0.421,0.511,0.878,2
+INSP-00083,2026-07-02,South,Site 083,Building Perimeter,No Signs,0.625,0.787,0.777,6
+INSP-00084,2026-07-05,West,Site 084,Sanitation,Moderate Signs,0.649,0.492,0.43,4
+INSP-00085,2026-07-08,Central,Site 085,Sanitation,Minor Signs,0.523,0.644,0.609,10
+INSP-00086,2026-07-11,North-East,Site 086,Rodent Signs,Moderate Signs,0.627,0.513,0.887,4
+INSP-00087,2026-07-14,North,Site 087,Sanitation,Moderate Signs,0.96,0.096,0.102,10
+INSP-00088,2026-07-17,East,Site 088,Rodent Signs,No Signs,0.061,0.322,0.316,4
+INSP-00089,2026-07-20,South,Site 089,Rodent Signs,Minor Signs,0.194,0.375,0.378,3
+INSP-00090,2026-07-23,West,Site 090,Drainage,Minor Signs,0.816,0.555,0.321,6
+INSP-00091,2026-07-26,Central,Site 091,Rodent Signs,No Signs,0.163,0.063,0.536,11
+INSP-00092,2026-07-29,North-East,Site 092,Waste Storage,Minor Signs,0.896,0.742,0.155,6
+INSP-00093,2026-08-01,North,Site 093,Rodent Signs,Moderate Signs,0.098,0.54,0.553,4
+INSP-00094,2026-08-04,East,Site 094,Sanitation,Moderate Signs,0.646,0.294,0.419,1
+INSP-00095,2026-08-07,South,Site 095,Drainage,No Signs,0.243,0.588,0.505,6
+INSP-00096,2026-08-10,West,Site 096,Waste Storage,Minor Signs,0.362,0.853,0.572,11
+INSP-00097,2026-08-13,Central,Site 097,Sanitation,Minor Signs,0.23,0.362,0.189,9
+INSP-00098,2026-08-16,North-East,Site 098,Drainage,Minor Signs,0.908,0.574,0.728,4
+INSP-00099,2026-08-19,North,Site 099,Building Perimeter,Minor Signs,0.576,0.397,0.871,7
+INSP-00100,2026-08-22,East,Site 100,Sanitation,Minor Signs,0.147,0.22,0.861,7

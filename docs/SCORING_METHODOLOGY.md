@@ -1,0 +1,1 @@
+# Scoring Methodology\nTransparent local operational heuristics; no external APIs.\n

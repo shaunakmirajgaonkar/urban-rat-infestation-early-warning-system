@@ -1,0 +1,1 @@
+# Data Dictionary\nSee `doc/DATA_DICTIONARY.md`.\n

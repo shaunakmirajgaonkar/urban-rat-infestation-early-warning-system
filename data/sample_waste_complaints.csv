@@ -1,0 +1,121 @@
+complaint_id,complaint_date,zone,area_name,complaint_type,status,complaint_count,repeat_complaint_pressure_index,sanitation_pressure_index,food_attractant_pressure_index
+COM-00001,2026-07-01,East,Complaint Area 001,Food Waste,Open,6,0.382,0.473,0.846
+COM-00002,2026-07-02,South,Complaint Area 002,Damaged Drain,In Review,6,0.576,0.161,0.948
+COM-00003,2026-07-03,West,Complaint Area 003,Other Sanitation,Open,1,0.239,0.873,0.81
+COM-00004,2026-07-04,Central,Complaint Area 004,Illegal Dumping,Resolved,4,0.888,0.844,0.129
+COM-00005,2026-07-05,North-East,Complaint Area 005,Food Waste,In Review,6,0.406,0.365,0.516
+COM-00006,2026-07-06,North,Complaint Area 006,Other Sanitation,Resolved,2,0.941,0.347,0.326
+COM-00007,2026-07-07,East,Complaint Area 007,Other Sanitation,Open,1,0.773,0.495,0.606
+COM-00008,2026-07-08,South,Complaint Area 008,Other Sanitation,Open,4,0.83,0.455,0.476
+COM-00009,2026-07-09,West,Complaint Area 009,Food Waste,In Review,1,0.403,0.426,0.871
+COM-00010,2026-07-10,Central,Complaint Area 010,Rodent Sighting,Resolved,1,0.526,0.51,0.542
+COM-00011,2026-07-11,North-East,Complaint Area 011,Rodent Sighting,Resolved,1,0.336,0.808,0.503
+COM-00012,2026-07-12,North,Complaint Area 012,Illegal Dumping,In Review,4,0.626,0.209,0.517
+COM-00013,2026-07-13,East,Complaint Area 013,Rodent Sighting,Open,6,0.319,0.201,0.593
+COM-00014,2026-07-14,South,Complaint Area 014,Rodent Sighting,Resolved,4,0.713,0.65,0.557
+COM-00015,2026-07-15,West,Complaint Area 015,Food Waste,Open,3,0.579,0.214,0.114
+COM-00016,2026-07-16,Central,Complaint Area 016,Waste Overflow,Open,3,0.468,0.275,0.908
+COM-00017,2026-07-17,North-East,Complaint Area 017,Other Sanitation,Open,2,0.371,0.394,0.396
+COM-00018,2026-07-18,North,Complaint Area 018,Rodent Sighting,Resolved,5,0.752,0.596,0.17
+COM-00019,2026-07-19,East,Complaint Area 019,Waste Overflow,Resolved,5,0.203,0.689,0.487
+COM-00020,2026-07-20,South,Complaint Area 020,Rodent Sighting,In Review,6,0.533,0.533,0.295
+COM-00021,2026-07-21,West,Complaint Area 021,Illegal Dumping,Open,2,0.308,0.825,0.363
+COM-00022,2026-07-22,Central,Complaint Area 022,Food Waste,Open,5,0.379,0.95,0.481
+COM-00023,2026-07-23,North-East,Complaint Area 023,Damaged Drain,Open,3,0.616,0.577,0.189
+COM-00024,2026-07-24,North,Complaint Area 024,Rodent Sighting,Open,3,0.262,0.439,0.777
+COM-00025,2026-07-25,East,Complaint Area 025,Waste Overflow,In Review,4,0.707,0.694,0.63
+COM-00026,2026-07-26,South,Complaint Area 026,Rodent Sighting,Resolved,1,0.763,0.549,0.588
+COM-00027,2026-07-27,West,Complaint Area 027,Illegal Dumping,In Review,4,0.423,0.756,0.206
+COM-00028,2026-07-28,Central,Complaint Area 028,Waste Overflow,In Review,4,0.92,0.166,0.311
+COM-00029,2026-07-29,North-East,Complaint Area 029,Other Sanitation,In Review,5,0.884,0.272,0.771
+COM-00030,2026-07-30,North,Complaint Area 030,Food Waste,In Review,4,0.541,0.571,0.686
+COM-00031,2026-07-31,East,Complaint Area 031,Rodent Sighting,Resolved,5,0.727,0.585,0.445
+COM-00032,2026-08-01,South,Complaint Area 032,Illegal Dumping,Resolved,6,0.729,0.684,0.649
+COM-00033,2026-08-02,West,Complaint Area 033,Other Sanitation,In Review,3,0.489,0.973,0.76
+COM-00034,2026-08-03,Central,Complaint Area 034,Damaged Drain,Resolved,3,0.459,0.399,0.559
+COM-00035,2026-08-04,North-East,Complaint Area 035,Waste Overflow,Resolved,4,0.248,0.947,0.556
+COM-00036,2026-08-05,North,Complaint Area 036,Illegal Dumping,Open,2,0.744,0.262,0.764
+COM-00037,2026-08-06,East,Complaint Area 037,Damaged Drain,In Review,5,0.636,0.894,0.417
+COM-00038,2026-08-07,South,Complaint Area 038,Rodent Sighting,In Review,3,0.445,0.179,0.655
+COM-00039,2026-08-08,West,Complaint Area 039,Illegal Dumping,In Review,4,0.751,0.533,0.619
+COM-00040,2026-08-09,Central,Complaint Area 040,Waste Overflow,In Review,6,0.688,0.89,0.353
+COM-00041,2026-08-10,North-East,Complaint Area 041,Food Waste,In Review,4,0.485,0.3,0.443
+COM-00042,2026-08-11,North,Complaint Area 042,Rodent Sighting,Open,5,0.32,0.353,0.68
+COM-00043,2026-08-12,East,Complaint Area 043,Rodent Sighting,Open,4,0.279,0.662,0.431
+COM-00044,2026-08-13,South,Complaint Area 044,Damaged Drain,In Review,2,0.617,0.407,0.536
+COM-00045,2026-08-14,West,Complaint Area 045,Other Sanitation,Open,5,0.55,0.295,0.122
+COM-00046,2026-08-15,Central,Complaint Area 046,Other Sanitation,In Review,3,0.522,0.451,0.314
+COM-00047,2026-08-16,North-East,Complaint Area 047,Rodent Sighting,In Review,5,0.755,0.193,0.485
+COM-00048,2026-08-17,North,Complaint Area 048,Food Waste,Open,5,0.555,0.7,0.194
+COM-00049,2026-08-18,East,Complaint Area 049,Food Waste,In Review,4,0.343,0.849,0.246
+COM-00050,2026-08-19,South,Complaint Area 050,Damaged Drain,Open,3,0.842,0.491,0.183
+COM-00051,2026-08-20,West,Complaint Area 051,Food Waste,Resolved,5,0.244,0.472,0.271
+COM-00052,2026-08-21,Central,Complaint Area 052,Food Waste,In Review,6,0.675,0.123,0.92
+COM-00053,2026-08-22,North-East,Complaint Area 053,Food Waste,Open,5,0.613,0.273,0.497
+COM-00054,2026-08-23,North,Complaint Area 054,Damaged Drain,In Review,2,0.728,0.682,0.318
+COM-00055,2026-08-24,East,Complaint Area 055,Food Waste,In Review,1,0.68,0.319,0.654
+COM-00056,2026-08-25,South,Complaint Area 056,Rodent Sighting,Open,4,0.382,0.503,0.82
+COM-00057,2026-08-26,West,Complaint Area 057,Other Sanitation,Open,3,0.275,0.587,0.191
+COM-00058,2026-08-27,Central,Complaint Area 058,Other Sanitation,Open,4,0.313,0.83,0.478
+COM-00059,2026-08-28,North-East,Complaint Area 059,Food Waste,Open,5,0.33,0.743,0.12
+COM-00060,2026-08-29,North,Complaint Area 060,Waste Overflow,Resolved,6,0.479,0.255,0.411
+COM-00061,2026-08-30,East,Complaint Area 061,Waste Overflow,Open,5,0.495,0.31,0.204
+COM-00062,2026-08-31,South,Complaint Area 062,Damaged Drain,Open,6,0.371,0.384,0.322
+COM-00063,2026-07-01,West,Complaint Area 063,Illegal Dumping,Resolved,3,0.176,0.207,0.388
+COM-00064,2026-07-02,Central,Complaint Area 064,Illegal Dumping,In Review,1,0.261,0.633,0.461
+COM-00065,2026-07-03,North-East,Complaint Area 065,Waste Overflow,Open,4,0.236,0.979,0.319
+COM-00066,2026-07-04,North,Complaint Area 066,Rodent Sighting,Resolved,2,0.214,0.934,0.928
+COM-00067,2026-07-05,East,Complaint Area 067,Other Sanitation,Open,5,0.542,0.666,0.119
+COM-00068,2026-07-06,South,Complaint Area 068,Illegal Dumping,In Review,1,0.242,0.376,0.92
+COM-00069,2026-07-07,West,Complaint Area 069,Other Sanitation,Resolved,3,0.669,0.69,0.692
+COM-00070,2026-07-08,Central,Complaint Area 070,Illegal Dumping,Open,1,0.481,0.716,0.241
+COM-00071,2026-07-09,North-East,Complaint Area 071,Waste Overflow,In Review,4,0.3,0.212,0.625
+COM-00072,2026-07-10,North,Complaint Area 072,Waste Overflow,Open,1,0.648,0.705,0.21
+COM-00073,2026-07-11,East,Complaint Area 073,Other Sanitation,Resolved,4,0.638,0.153,0.199
+COM-00074,2026-07-12,South,Complaint Area 074,Food Waste,Open,6,0.455,0.436,0.873
+COM-00075,2026-07-13,West,Complaint Area 075,Other Sanitation,In Review,5,0.544,0.232,0.326
+COM-00076,2026-07-14,Central,Complaint Area 076,Damaged Drain,In Review,3,0.749,0.205,0.245
+COM-00077,2026-07-15,North-East,Complaint Area 077,Rodent Sighting,In Review,3,0.325,0.472,0.1
+COM-00078,2026-07-16,North,Complaint Area 078,Food Waste,Open,4,0.275,0.978,0.522
+COM-00079,2026-07-17,East,Complaint Area 079,Damaged Drain,In Review,4,0.176,0.428,0.757
+COM-00080,2026-07-18,South,Complaint Area 080,Waste Overflow,Open,1,0.428,0.822,0.58
+COM-00081,2026-07-19,West,Complaint Area 081,Damaged Drain,Open,2,0.624,0.893,0.877
+COM-00082,2026-07-20,Central,Complaint Area 082,Illegal Dumping,Resolved,5,0.494,0.83,0.63
+COM-00083,2026-07-21,North-East,Complaint Area 083,Food Waste,Open,5,0.684,0.418,0.55
+COM-00084,2026-07-22,North,Complaint Area 084,Other Sanitation,Open,3,0.382,0.888,0.684
+COM-00085,2026-07-23,East,Complaint Area 085,Illegal Dumping,In Review,5,0.399,0.31,0.886
+COM-00086,2026-07-24,South,Complaint Area 086,Illegal Dumping,Open,3,0.723,0.466,0.546
+COM-00087,2026-07-25,West,Complaint Area 087,Food Waste,Resolved,5,0.393,0.739,0.237
+COM-00088,2026-07-26,Central,Complaint Area 088,Rodent Sighting,Resolved,3,0.872,0.397,0.175
+COM-00089,2026-07-27,North-East,Complaint Area 089,Rodent Sighting,Open,1,0.384,0.445,0.925
+COM-00090,2026-07-28,North,Complaint Area 090,Illegal Dumping,Open,6,0.169,0.616,0.303
+COM-00091,2026-07-29,East,Complaint Area 091,Damaged Drain,Open,3,0.712,0.714,0.512
+COM-00092,2026-07-30,South,Complaint Area 092,Damaged Drain,In Review,6,0.459,0.263,0.226
+COM-00093,2026-07-31,West,Complaint Area 093,Rodent Sighting,Resolved,6,0.249,0.939,0.176
+COM-00094,2026-08-01,Central,Complaint Area 094,Other Sanitation,Open,6,0.478,0.911,0.655
+COM-00095,2026-08-02,North-East,Complaint Area 095,Rodent Sighting,Open,4,0.472,0.911,0.856
+COM-00096,2026-08-03,North,Complaint Area 096,Food Waste,Open,3,0.536,0.218,0.127
+COM-00097,2026-08-04,East,Complaint Area 097,Rodent Sighting,In Review,1,0.212,0.559,0.192
+COM-00098,2026-08-05,South,Complaint Area 098,Illegal Dumping,Open,6,0.688,0.745,0.403
+COM-00099,2026-08-06,West,Complaint Area 099,Rodent Sighting,Open,3,0.393,0.412,0.923
+COM-00100,2026-08-07,Central,Complaint Area 100,Rodent Sighting,Open,6,0.253,0.882,0.784
+COM-00101,2026-08-08,North-East,Complaint Area 101,Rodent Sighting,Open,6,0.388,0.894,0.203
+COM-00102,2026-08-09,North,Complaint Area 102,Damaged Drain,In Review,3,0.18,0.449,0.311
+COM-00103,2026-08-10,East,Complaint Area 103,Illegal Dumping,In Review,6,0.781,0.413,0.557
+COM-00104,2026-08-11,South,Complaint Area 104,Rodent Sighting,In Review,4,0.396,0.309,0.582
+COM-00105,2026-08-12,West,Complaint Area 105,Illegal Dumping,Open,6,0.814,0.541,0.493
+COM-00106,2026-08-13,Central,Complaint Area 106,Food Waste,In Review,2,0.478,0.36,0.374
+COM-00107,2026-08-14,North-East,Complaint Area 107,Other Sanitation,Resolved,4,0.882,0.654,0.795
+COM-00108,2026-08-15,North,Complaint Area 108,Food Waste,Open,1,0.731,0.669,0.541
+COM-00109,2026-08-16,East,Complaint Area 109,Rodent Sighting,In Review,1,0.665,0.693,0.549
+COM-00110,2026-08-17,South,Complaint Area 110,Rodent Sighting,Resolved,4,0.754,0.522,0.16
+COM-00111,2026-08-18,West,Complaint Area 111,Damaged Drain,Open,1,0.485,0.177,0.788
+COM-00112,2026-08-19,Central,Complaint Area 112,Waste Overflow,Open,4,0.972,0.81,0.846
+COM-00113,2026-08-20,North-East,Complaint Area 113,Damaged Drain,Open,1,0.187,0.139,0.226
+COM-00114,2026-08-21,North,Complaint Area 114,Rodent Sighting,In Review,5,0.715,0.962,0.723
+COM-00115,2026-08-22,East,Complaint Area 115,Waste Overflow,Open,5,0.466,0.277,0.15
+COM-00116,2026-08-23,South,Complaint Area 116,Rodent Sighting,Open,6,0.842,0.515,0.795
+COM-00117,2026-08-24,West,Complaint Area 117,Damaged Drain,In Review,6,0.321,0.51,0.675
+COM-00118,2026-08-25,Central,Complaint Area 118,Waste Overflow,Open,4,0.874,0.86,0.245
+COM-00119,2026-08-26,North-East,Complaint Area 119,Other Sanitation,Resolved,4,0.225,0.557,0.733
+COM-00120,2026-08-27,North,Complaint Area 120,Waste Overflow,In Review,4,0.877,0.461,0.736
